@@ -4,3 +4,8 @@ renderメソッドのreturn内のみ、JSXで記述する必要があります�
 ユーザーの動きに合わせて変わる値のことを、Reactではstate
 stateは、constructorの中で、オブジェクトとして定義
 this.setState({プロパティ名: 変更する値})とすることで、指定されたプロパティに対応するstateの値が変更されます。その結果、「this.state.name」で表示できる値も変更
+index.js内で「ReactDOM.render(<App />, ...」と書くことで、App.jsのJSXが、HTMLに変換
+JSXにクラス名をつける場合、「className='クラス名'」
+propsは、「props名=値」という形で、コンポーネントを呼び出す箇所で渡します。今回は、Languageコンポーネントにnameとimageという2つのpropsを渡しています。
+mapメソッドの戻り値はJSXなので、引数であるfruitItemは中括弧{}で囲むことに注意
+変数に代入するJSXが複数行の場合、下図のようにJSXを()で
